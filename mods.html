@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minecraft Fan Hub | おすすめMOD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="fan-logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <a class="site-logo" href="home.html">
+          <img class="site-logo-image" src="fan-logo.svg" alt="Minecraft Fan Hub ロゴ" />
+          <span class="site-logo-text">Minecraft Fan Hub</span>
+        </a>
+        <nav class="main-nav" aria-label="主要ナビゲーション">
+          <a href="home.html">ホーム</a>
+          <a href="builds.html">建築ギャラリー</a>
+          <a href="news.html">ニュース</a>
+          <a href="about.html">概要</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="reveal-block">
+        <h1 class="section-title">おすすめMODセレクション</h1>
+        <p>
+          バニラの世界をさらに広げる注目MODをご紹介。導入前にMinecraftのバージョンとForge/Fabricの対応を確認しましょう。
+        </p>
+      </section>
+
+      <section class="card-grid reveal-block">
+        <article class="card">
+          <img class="mod-thumb" src="https://media.forgecdn.net/avatars/thumbnails/38/443/64/64/635967379182857299.png" alt="Techgunsのバトルシーン" loading="lazy" />
+          <h3>Techguns</h3>
+          <p>
+            銃器とハイテク装備で戦闘を強化するMOD。勢力拠点や巨大ボスが追加され、サバイバルでもシューティング感覚が味わえます。
+          </p>
+          <a class="pixel-button" href="https://www.curseforge.com/minecraft/mc-mods/techguns" target="_blank" rel="noopener">詳細を見る</a>
+        </article>
+
+        <article class="card">
+          <img class="mod-thumb" src="https://media.forgecdn.net/avatars/thumbnails/29/69/64/64/635838945588716414.jpeg" alt="JEIのレシピ検索画面" loading="lazy" />
+          <h3>Just Enough Items (JEI)</h3>
+          <p>
+            レシピ検索・アイテム確認の定番ツール。導入MODが多いほど真価を発揮するので、まず最初に入れておきたいアシストMODです。
+          </p>
+          <a class="pixel-button" href="https://www.curseforge.com/minecraft/mc-mods/jei" target="_blank" rel="noopener">詳細を見る</a>
+        </article>
+
+        <article class="card">
+          <img class="mod-thumb" src="https://media.forgecdn.net/avatars/thumbnails/467/691/64/64/637749969243449870.png" alt="Mouse Tweaksのインベントリ操作" loading="lazy" />
+          <h3>Mouse Tweaks</h3>
+          <p>
+            ドラッグ操作やマウスホイールを活用してインベントリ整理を高速化。クラフトやチェスト整理が一気に快適になります。
+          </p>
+          <a class="pixel-button" href="https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks" target="_blank" rel="noopener">詳細を見る</a>
+        </article>
+
+        <article class="card">
+          <img class="mod-thumb" src="https://media.forgecdn.net/avatars/thumbnails/47/527/64/64/636066936394500688.png" alt="AppleSkinのHUD表示例" loading="lazy" />
+          <h3>AppleSkin</h3>
+          <p>
+            満腹度と隠し満腹度をHUDに表示してくれる軽量MOD。サバイバルでの食料管理が直感的になり、食生活を最適化できます。
+          </p>
+          <a class="pixel-button" href="https://www.curseforge.com/minecraft/mc-mods/appleskin" target="_blank" rel="noopener">詳細を見る</a>
+        </article>
+
+        <article class="card">
+          <img class="mod-thumb" src="https://media.forgecdn.net/avatars/thumbnails/10/842/64/64/635468327818431130.png" alt="Storage Drawersの倉庫画像" loading="lazy" />
+          <h3>Storage Drawers</h3>
+          <p>
+            整理整頓に便利な引き出し式ストレージ。表示パネルで中身が一目瞭然になり、大量アイテムの管理がビジュアル的にスッキリします。
+          </p>
+          <a class="pixel-button" href="https://www.curseforge.com/minecraft/mc-mods/storage-drawers" target="_blank" rel="noopener">詳細を見る</a>
+        </article>
+      </section>
+
+      <section class="mod-preview reveal-block" aria-live="polite" hidden>
+        <div class="mod-preview__frame">
+          <img src="" alt="選択されたMODのプレビュー画像" />
+        </div>
+        <button class="pixel-button mod-preview__close" type="button">閉じる</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2024 Minecraft Fan Hub. 非公式ファンサイトです。</p>
+    </footer>
+
+    <script src="sucuriputo.js" defer></script>
+    <noscript>このサイトをフル体験するにはJavaScriptを有効にしてください。</noscript>
+  </body>
+</html>

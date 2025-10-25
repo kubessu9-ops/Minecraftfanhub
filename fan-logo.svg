@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" fill="#3f6125"/>
+  <g transform="translate(20 10)">
+    <polygon points="40,0 80,20 40,40 0,20" fill="#76c04f"/>
+    <polygon points="0,20 40,40 40,80 0,60" fill="#5a3f1b"/>
+    <polygon points="80,20 80,60 40,80 40,40" fill="#4a2e13"/>
+    <polygon points="0,20 10,24 40,38 70,24 80,20 40,36" fill="#569735"/>
+    <polygon points="10,24 10,56 40,70 40,38" fill="#6d4c22"/>
+    <polygon points="70,24 70,56 40,70 40,38" fill="#5c3a18"/>
+  </g>
+  <text x="60" y="82" fill="#ffffff" font-family="'Press Start 2P', 'Minecraftia', monospace" font-size="28" font-weight="700" text-anchor="middle">FAN</text>
+</svg>

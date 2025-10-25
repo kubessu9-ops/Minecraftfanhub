@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minecraft Fan Hub | ホーム</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="fan-logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <a class="site-logo" href="home.html">
+          <img class="site-logo-image" src="fan-logo.svg" alt="Minecraft Fan Hub ロゴ" />
+          <span class="site-logo-text">Minecraft Fan Hub</span>
+        </a>
+        <nav class="main-nav" aria-label="主要ナビゲーション">
+          <a href="mods.html">MOD</a>
+          <a href="builds.html">建築ギャラリー</a>
+          <a href="news.html">ニュース</a>
+          <a href="about.html">概要</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero reveal-block">
+        <h1>Minecraft Fan Hub</h1>
+        <p>
+          冒険、建築、そして創造のすべてを集めたファンサイトへようこそ。<br />
+          人気MOD・建築ギャラリー・最新ニュースをひとまとめにお届けします。
+        </p>
+        <a class="pixel-button cta-button" href="./mods.html">人気MODをチェック</a>
+      </section>
+
+      <section class="reveal-block">
+        <h2 class="section-title">コミュニティ機能</h2>
+        <div class="card-grid card-grid--text">
+          <article class="card text-card">
+            <h3>クエスト掲示板</h3>
+            <p>冒険アイデアを共有し合える掲示板を準備中。プレイヤー同士で「今日の任務」を決めて挑戦してみましょう。</p>
+            <ul class="pixel-list">
+              <li>ジャンルごとにタグ検索</li>
+              <li>マルチ用パーティ募集枠</li>
+              <li>完了報告でバッジ獲得</li>
+            </ul>
+          </article>
+          <article class="card text-card">
+            <h3>インスピレーションメモ</h3>
+            <p>建築やレッドストーンの小ネタをメモるノート機能を追加予定。思いついたアイデアを忘れず記録できます。</p>
+            <ul class="pixel-list">
+              <li>ドットフォントのメモテンプレ</li>
+              <li>お気に入り共有で投票可</li>
+              <li>PDFエクスポート対応</li>
+            </ul>
+          </article>
+          <article class="card text-card">
+            <h3>ファン交流ラウンジ</h3>
+            <p>Discordと連携したラウンジで、スクショや配信予定を手軽に告知。週末には共同イベントも開催予定です。</p>
+            <ul class="pixel-list">
+              <li>チャンネル別に自動アーカイブ</li>
+              <li>スクショをモザイク風に表示</li>
+              <li>ライブ配信リマインダー</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal-block">
+        <h2 class="section-title">今週の冒険チャレンジ</h2>
+        <p>ソロでもマルチでも楽しめる短期チャレンジをピックアップ。気分転換にどうぞ！</p>
+        <div class="challenge-board">
+          <article class="challenge-board__item">
+            <h3>#01 地下深くの温泉郷</h3>
+            <p>ディープスレート層で温泉テーマの拠点を設計。光源ブロックを3種類以上使って癒し空間を演出しよう。</p>
+          </article>
+          <article class="challenge-board__item">
+            <h3>#02 1チャンク自動農園</h3>
+            <p>16×16の範囲に作物と畜産設備を詰め込み、食料の自給自足を目指そう。レッドストーンの工夫で効率アップ！</p>
+          </article>
+          <article class="challenge-board__item">
+            <h3>#03 ネザー交通整備</h3>
+            <p>ネザー天井に高速移動路を敷設。ハーフブロックと氷を組み合わせ、安全かつスピーディに旅行できるルートに。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal-block">
+        <h2 class="section-title">インスピレーションジェネレーター</h2>
+        <div class="idea-generator">
+          <p class="idea-output">読み込み中...</p>
+          <button class="pixel-button" type="button" data-idea-trigger>新しいアイデアを引く</button>
+        </div>
+      </section>
+
+      <section class="reveal-block">
+        <h2 class="section-title">運営からのお知らせ</h2>
+        <div class="info-panel">
+          <p>現在、Minecraft Fan Hub Discord Server を準備中です。ボイスチャットでの建築会や、最新MODの導入相談などをワンストップで楽しめる場を目指しています。</p>
+          <p>サーバー公開時には限定ロールやスペシャルイベントを用意予定。正式オープンの案内を受け取りたい方はニュースページの更新通知をチェックしてください！</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2024 Minecraft Fan Hub. 非公式ファンサイトです。</p>
+    </footer>
+
+    <script src="sucuriputo.js" defer></script>
+    <noscript>このサイトをフル体験するにはJavaScriptを有効にしてください。</noscript>
+  </body>
+</html>
